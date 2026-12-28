@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,viewport-fit=cover">
+<title>Ever Scale</title>
+<meta name="claude:search" content="Ever Scale is an endless arcade game about growing without a limit. You steer a cream-coloured one-eyed creature by dragging or with the keyboard, eat smaller things, and pick a mutation each time you grow tenfold and the camera pulls out to a bigger world. Bright flat worlds with spiky hunters. A mix of a survivors-style roguelite, Katamari and agar.io.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chango&family=Nunito:wght@600;800&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="c" aria-label="Game world"></canvas>
+
+<header id="hud" hidden>
+  <div id="where"><b id="name"></b><span id="size"></span></div>
+  <button id="pause" aria-label="Pause"><i></i><i></i></button>
+  <div id="bar"><div id="fill"></div></div>
+  <p id="law"></p>
+</header>
+<p id="toast" role="status"></p>
+
+<section id="title" class="sheet">
+  <h1>Ever Scale</h1>
+  <p>Eat what is smaller. Outgrow what hunts you. There is no largest size.</p>
+  <button id="go" class="main">Play</button>
+  <button id="skip" hidden></button>
+  <small id="record">Drag anywhere to swim. You shoot on your own.</small>
+</section>
+
+<section id="pick" class="sheet" hidden>
+  <h2 id="pickname"></h2>
+  <p id="picknote"></p>
+  <div id="cards"></div>
+</section>
+
+<section id="rest" class="sheet" hidden>
+  <h2>Paused</h2>
+  <dl id="stats"></dl>
+  <button id="resume" class="main">Keep going</button>
+  <button id="mute"></button>
+</section>
+
+<section id="end" class="sheet" hidden>
+  <h2 id="endname"></h2>
+  <p id="endnote"></p>
+  <button id="again" class="main">Go again</button>
+  <button id="low" hidden>Start from the smallest</button>
+</section>
+
+<script type="module" src="js/main.js"></script>
+</body>
+</html>
